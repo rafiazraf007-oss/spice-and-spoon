@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Spice & Spoon — fresh, delicious food made with love.">
+  <title>Spice & Spoon | Fresh Food, Happy Moments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline">FRESH INGREDIENTS · BIG FLAVOURS · GOOD TIMES</div>
+  <header class="header">
+    <a class="brand" href="#home"><span class="brand-mark">S</span><span>SPICE <em>&</em> SPOON</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a><a href="#about">Our Story</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#menu">Explore Menu <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">WELCOME TO SPICE & SPOON</p>
+        <h1>Good food.<br><span>Great mood.</span></h1>
+        <p class="hero-text">A little spice, a lot of love. Discover comforting favourites and exciting new flavours, made fresh every day.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#menu">View Our Menu <span>→</span></a><a class="text-link" href="#about">Discover our story</a></div>
+        <div class="hero-note"><span class="stars">★★★★★</span><span>Made fresh. Served with love.</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-image"></div><div class="round-stamp">FRESH<br> & TASTY<br><b>✳</b></div>
+        <div class="hero-caption"><strong>Made for sharing</strong><span>Every bite tells a story.</span></div>
+      </div>
+    </section>
+
+    <section class="feature-strip">
+      <div><span>✳</span><strong>Fresh ingredients</strong><small>Picked with care</small></div>
+      <div><span>♨</span><strong>Made to order</strong><small>Always fresh & warm</small></div>
+      <div><span>♡</span><strong>Made with love</strong><small>Good food, good people</small></div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="about-photo"></div>
+      <div class="about-copy"><p class="eyebrow">A LITTLE ABOUT US</p><h2>We believe every meal should feel <i>special.</i></h2><p>At Spice & Spoon, we bring people together through honest cooking, fresh ingredients and bold flavours. From quick lunches to slow dinners, every dish is prepared with attention and a generous sprinkle of love.</p><a class="under-link" href="#contact">Come say hello <span>→</span></a></div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-heading"><div><p class="eyebrow">WHAT'S COOKING?</p><h2>Our popular <i>plates.</i></h2></div><p>Thoughtful ingredients. Delicious combinations.<br>Something for every craving.</p></div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="all">All dishes</button><button class="filter" data-category="mains">Main course</button><button class="filter" data-category="snacks">Snacks</button><button class="filter" data-category="drinks">Drinks</button>
+      </div>
+      <div class="food-grid" id="foodGrid">
+        <article class="food-card" data-category="mains"><div class="food-img food-one"><span>BESTSELLER</span></div><div class="food-info"><div><h3>Grilled Chicken Bowl</h3><p>Herb rice, grilled chicken, fresh greens</p></div><strong>৳ 420</strong></div></article>
+        <article class="food-card" data-category="mains"><div class="food-img food-two"></div><div class="food-info"><div><h3>Creamy Pasta</h3><p>Silky sauce, parmesan, garden herbs</p></div><strong>৳ 380</strong></div></article>
+        <article class="food-card" data-category="snacks"><div class="food-img food-three"></div><div class="food-info"><div><h3>Crispy Loaded Fries</h3><p>Golden fries, house seasoning, dip</p></div><strong>৳ 220</strong></div></article>
+        <article class="food-card" data-category="snacks"><div class="food-img food-four"></div><div class="food-info"><div><h3>Classic Beef Burger</h3><p>Juicy patty, cheese, fresh vegetables</p></div><strong>৳ 350</strong></div></article>
+        <article class="food-card" data-category="drinks"><div class="food-img food-five"></div><div class="food-info"><div><h3>Fresh Citrus Cooler</h3><p>Lemon, mint, sparkling refreshment</p></div><strong>৳ 160</strong></div></article>
+        <article class="food-card" data-category="drinks"><div class="food-img food-six"></div><div class="food-info"><div><h3>Berry Smoothie</h3><p>Mixed berries, yoghurt, a little honey</p></div><strong>৳ 240</strong></div></article>
+      </div>
+    </section>
+
+    <section class="quote-band"><p class="eyebrow">THE SPICE & SPOON PROMISE</p><h2>“The best memories<br>are made around <i>the table.</i>”</h2><a class="button button-light" href="#contact">Plan your visit <span>→</span></a></section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-heading"><div><p class="eyebrow">A FEAST FOR THE EYES</p><h2>Fresh from <i>our kitchen.</i></h2></div><p>Take a peek at the flavours,<br>moments and people we love.</p></div>
+      <div class="gallery-grid"><div class="gallery g1"></div><div class="gallery g2"></div><div class="gallery g3"></div><div class="gallery g4"></div></div>
+    </section>
+
+    <section class="contact" id="contact"><div><p class="eyebrow">COME HUNGRY, LEAVE HAPPY</p><h2>Let's make<br>your day <i>delicious.</i></h2><p>Drop by for a meal, bring your friends, or simply say hello. We'd love to see you.</p></div><div class="contact-details"><div><small>FIND US</small><strong>House 12, Road 5, Dhanmondi<br>Dhaka, Bangladesh</strong></div><div><small>CALL US</small><strong>+880 1700-000000</strong></div><div><small>OPENING HOURS</small><strong>Every day · 11:00 AM – 10:30 PM</strong></div><a class="button button-dark" href="mailto:hello@spiceandspoon.example">Get in touch <span>↗</span></a></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">S</span><span>SPICE <em>&</em> SPOON</span></a><p>Fresh food. Happy moments. © <span id="year"></span> Spice & Spoon.</p><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
